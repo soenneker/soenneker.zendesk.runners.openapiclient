@@ -31,6 +31,6 @@
         <PackageReference Include="Soenneker.Managers.Runners" Version="11.0.2759" />
         <PackageReference Include="Soenneker.OpenApi.Fixer" Version="11.0.452" />
         <PackageReference Include="Soenneker.Utils.File.Download" Version="11.0.1872" />
-        <PackageReference Include="Soenneker.Utils.Yaml" Version="11.0.263" />
+        <PackageReference Include="Soenneker.Utils.Yaml" Version="11.0.264" />
     </ItemGroup>
 </Project>
